@@ -1,13 +1,11 @@
-# Welcome to H2O Image Styling Art Studio's wiki!
+# Development Guide
 
-## Development Guide
-
-### Requirements
+## Requirements
 * Linux
 * Python 3.7
 * GPU Support
 
-### Setting up locally
+## Setting up locally
 
 1. Clone the repository:
 ```
@@ -19,7 +17,7 @@ git clone https://github.com/h2oai/wave-image-styler.git
 make setup
 ```
 
-### Development
+## Running the app
 To run the app with active reload (automatically reload when changes are made):
 ```
 make dev
