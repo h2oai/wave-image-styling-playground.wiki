@@ -2,10 +2,10 @@
 
 ## Requirements
 * Linux
-* Python 3.7
+* Python 3.7+
 * GPU Support
 
-## Setting up locally
+## Local setup
 
 1. Clone the repository:
 ```
@@ -13,9 +13,15 @@ git clone https://github.com/h2oai/wave-image-styler.git
 ```
 
 2. Download the models, install the requirements, and set up the environment with:
-```
-make setup
-```
+* ```
+  make setup
+  ```
+
+* Diffusion Model Registration:
+  - Create an account on Hugging Face (Helps keep track of the safe use of the model)
+  - `cd models`
+  - `git clone https://huggingface.co/runwayml/stable-diffusion-v1-5`
+
 
 ## Running the app
 To run the app with active reload (automatically reload when changes are made):
