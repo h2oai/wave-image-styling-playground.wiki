@@ -19,8 +19,12 @@ git clone https://github.com/h2oai/wave-image-styler.git
 
 * Diffusion Model Registration:
   - Create an account on Hugging Face (Helps keep track of the safe use of the model)
+  - Head over to `https://huggingface.co/runwayml/stable-diffusion-v1-5` and accept the licensing agreement.
+  - Install [git-lfs](https://git-lfs.github.com/)
   - `cd models`
   - `git clone https://huggingface.co/runwayml/stable-diffusion-v1-5`
+  - `cd stable-diffusion-v1-5`
+  - `git lfs pull`
 
 
 ## Running the app
