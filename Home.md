@@ -2,7 +2,7 @@
 
 ## Requirements
 * Linux
-* Python 3.7+
+* Python 3.8.16+
 * GPU Support
 
 ## Local setup
@@ -35,6 +35,10 @@ git clone https://github.com/h2oai/wave-image-styler.git
   - `git clone https://huggingface.co/dalle-mini/vqgan_imagenet_f16_16384`
   - `cd vqgan_imagenet_f16_16384`
   - `git lfs pull`
+* ControlNet models:
+  - `cd models`
+  - `wget https://huggingface.co/lllyasviel/ControlNet/resolve/main/models/control_sd15_canny.pth`
+  - `wget https://huggingface.co/lllyasviel/ControlNet/resolve/main/models/control_sd15_scribble.pth`
 
 ## Running the app
 To run the app with active reload (automatically reload when changes are made):
